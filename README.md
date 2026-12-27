@@ -232,6 +232,10 @@ Developing an intelligent supply-chain decision-support system focused on transf
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=coderparesh&bg_color=0B1120&color=38BDF8&line=7C3AED&point=38BDF8&area=true&area_color=2563EB&hide_border=false&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 
+<br/><br/>
+
+<img width="100%" src="https://raw.githubusercontent.com/coderparesh/coderparesh/output/github-snake-dark.svg" alt="GitHub contribution snake" />
+
 </div>
 
 ---
