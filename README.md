@@ -37,7 +37,7 @@
 
 Hi, I'm **Paresh Patil**, an **AI/ML Engineer** passionate about designing and building intelligent systems that solve real-world problems.
 
-Currently working as an **AI/ML Intern at NP MedTech**, where I explore practical applications of AI and modern software engineering.
+Passionate about applying AI and modern software engineering to solve real-world problems.
 
 - 🤖 Focused on **Machine Learning**, **Deep Learning**, and **Generative AI**.
 - 🧠 Building **Agentic AI** applications and **Multi-Agent Systems**.
